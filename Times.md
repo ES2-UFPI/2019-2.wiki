@@ -3,13 +3,13 @@
 # Times de Desenvolvimento. 
 ---
 ## Time_1
-#### Nome:
-#### Lider: *LOGIN GITHUB*
+#### Nome:iFix
+#### Lider: Isaius
 #### Membros:
-*
-*
-*
-*
+* [Álvaro Ian - alvaro-ian](https://github.com/alvaro-ian)
+* [Caio Bruno - caiobjedi](https://github.com/caiobjedi)
+* [Edson Bisneto - edsonkz](https://github.com/edsonkz)
+* [Isaias Oliveira - Isaius](https://github.com/Isaius)
  
 ---
 ## Time_2
