@@ -4,7 +4,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 [TODO]: adicionar links p/ as wikis dos sub-projetos 
 
-[Wiki - Team 1](https://github.com/ES2-UFPI/)
+[Wiki - Team 1](https://github.com/ES2-UFPI/iFix/wiki)
 
 [Wiki - Lontra](https://github.com/ES2-UFPI/Lontra/wiki)
 
