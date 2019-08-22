@@ -23,13 +23,13 @@
 
 ---
 ## Time_3
-#### Nome:
-#### Lider: *LOGIN GITHUB*
+#### Nome: CADÊ App (Promoções e Notícias perto de você)
+#### Lider: https://github.com/LeGorge
 #### Membros:
-*
-*
-*
-*
+* [Anderson Guimarães Moura] https://github.com/LeGorge
+* [Luiz Guilherme Souza Teles] https://github.com/LuizGST
+* [Rodrigo]
+* [-]
 
 ---
 ## Time_4
