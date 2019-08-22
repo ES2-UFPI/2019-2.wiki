@@ -28,7 +28,7 @@
 #### Membros:
 * [Anderson Guimarães Moura - LeGorge](https://github.com/LeGorge)
 * [Luiz Guilherme Souza Teles - LuizGST](https://github.com/LuizGST)
-* [Rodrigo]
+* [Rodrigo de Brito - rodrigodz1](https://github.com/rodrigodz1)
 * [-]
 
 ---
