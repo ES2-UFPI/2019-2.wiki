@@ -26,8 +26,8 @@
 #### Nome: CADÊ App (Promoções e Notícias perto de você)
 #### Lider: https://github.com/LeGorge
 #### Membros:
-* [Anderson Guimarães Moura]https://github.com/LeGorge
-* [Luiz Guilherme Souza Teles]https://github.com/LuizGST
+* [Anderson Guimarães Moura - LeGorge](https://github.com/LeGorge)
+* [Luiz Guilherme Souza Teles - LuizGST](https://github.com/LuizGST)
 * [Rodrigo]
 * [-]
 
