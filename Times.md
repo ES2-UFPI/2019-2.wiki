@@ -3,7 +3,7 @@
 # Times de Desenvolvimento. 
 ---
 ## Time_1
-#### Nome: iFix
+#### Nome: eFix
 #### Lider: Isaius
 #### Membros:
 * [Álvaro Ian - alvaro-ian](https://github.com/alvaro-ian)
