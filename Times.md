@@ -40,13 +40,3 @@
 *
 *
 *
-
----
-## Time_5
-#### Nome:
-#### Lider: *LOGIN GITHUB*
-#### Membros:
-*
-*
-*
-*
