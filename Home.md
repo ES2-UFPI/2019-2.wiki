@@ -11,5 +11,3 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 [Wiki - Team 3](https://github.com/ES2-UFPI/)
 
 [Wiki - Team 4](https://github.com/ES2-UFPI/)
-
-[Wiki - Team 5](https://github.com/ES2-UFPI/)
