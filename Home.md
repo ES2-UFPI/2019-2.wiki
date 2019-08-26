@@ -8,6 +8,6 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 [Wiki - Lontra](https://github.com/ES2-UFPI/Lontra/wiki)
 
-[Wiki - Team 3](https://github.com/ES2-UFPI/PlataformaCajeh/wiki)
+[Wiki - PlataformaCajeh](https://github.com/ES2-UFPI/PlataformaCajeh/wiki)
 
 [Wiki - Team 4](https://github.com/ES2-UFPI/)
