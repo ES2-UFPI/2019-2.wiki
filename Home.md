@@ -6,7 +6,7 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 [Wiki - eFix](https://github.com/ES2-UFPI/eFix/wiki)
 
-[Wiki - Lontra](https://github.com/ES2-UFPI/Lontra/wiki)
+[Wiki - Lontra](https://docs.google.com/document/d/1Otj2mcb4i56QBszDM-kegOF4UBNkx1PGG-H-kMbvUyA/edit?usp=sharing)
 
 [Wiki - PlataformaCajeh](https://github.com/ES2-UFPI/PlataformaCajeh/wiki)
 
