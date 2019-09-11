@@ -10,4 +10,4 @@ Essa wiki deve ser utilizada para compartilhar matérias de interesse geral para
 
 [Wiki - PlataformaCajeh](https://github.com/ES2-UFPI/PlataformaCajeh/wiki)
 
-[Wiki - Team 4](https://github.com/ES2-UFPI/)
+[Wiki - CADÊ](https://github.com/ES2-UFPI/CADE/wiki)
