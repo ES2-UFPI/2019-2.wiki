@@ -14,7 +14,7 @@
 ---
 ## Time_2
 #### Nome: Lontra
-#### Lider: ianAraujj](https://github.com/ianAraujj)
+#### Lider: [ianAraujj](https://github.com/ianAraujj)
 #### Membros:
 * [Daniel Mesquita Cunha - CunhaDaniel](https://github.com/CunhaDaniel)
 * [Gabriel Costa Campos - igbcampos](https://github.com/igbcampos)
