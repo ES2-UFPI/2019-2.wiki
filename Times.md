@@ -4,7 +4,7 @@
 ---
 ## Time_1
 #### Nome: eFix
-#### Lider: Isaius
+#### Lider: https://github.com/alvaro-ian
 #### Membros:
 * [Álvaro Ian - alvaro-ian](https://github.com/alvaro-ian)
 * [Caio Bruno - caiobjedi](https://github.com/caiobjedi)
