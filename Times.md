@@ -33,8 +33,8 @@
 
 ---
 ## Time_4
-#### Nome: Plataforma Cajeh
-#### Lider: https://github.com/Cajeh
+#### Nome: Cajeh
+#### Lider: https://github.com/luchiago
 #### Membros:
 * [Daniel de Alencar Carvalho - Cajeh](https://github.com/Cajeh)
 * [João Guilherme Lima Waquim - JoaoGuilhermeLW](https://github.com/JoaoGuilhermeLW)
