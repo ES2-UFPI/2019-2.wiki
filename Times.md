@@ -34,7 +34,7 @@
 ---
 ## Time_4
 #### Nome: Cajeh
-#### Lider: [luchiago](https://github.com/luchiago)
+#### Lider: [JoaoGuilhermeLW](https://github.com/JoaoGuilhermeLW)
 #### Membros:
 * [Daniel de Alencar Carvalho - Cajeh](https://github.com/Cajeh)
 * [João Guilherme Lima Waquim - JoaoGuilhermeLW](https://github.com/JoaoGuilhermeLW)
