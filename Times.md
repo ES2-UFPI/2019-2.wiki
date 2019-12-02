@@ -24,7 +24,7 @@
 ---
 ## Time_3
 #### Nome: CADÊ App (Promoções e Notícias perto de você)
-#### Lider: https://github.com/rodrigodz1
+#### Lider: https://github.com/LuizGST
 #### Membros:
 * [Anderson Guimarães Moura - LeGorge](https://github.com/LeGorge)
 * [Luiz Guilherme Souza Teles - LuizGST](https://github.com/LuizGST)
